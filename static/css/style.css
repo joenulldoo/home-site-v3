@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+
+.container {
+    display: grid;
+    place-items: center; /* centers both */
+    height: 100vh;
+    background: #000000;
+}
+
+.box {
+    height: 100px;
+    text-align: center;
+    font-size: 40px;
+    color: #ffffff;
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+    line-height: 0.5;
+    background-color: #000000;
+}
+
+p {
+    margin: 0px;
+}
+
+.vt {
+    font-family: "VT323", monospace;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 130px;
+}
+
+@keyframes text-pulse {
+    0%   { text-shadow: 0px 0px 70px #ffffff; }
+    50% { text-shadow: 0px 0px 20px #ffffff; }
+    100% { text-shadow: 0px 0px 70px #ffffff; }
+}
+
+.social-icon {
+    width: 30px;
+    height: 30px;
+    filter: brightness(0) invert(1);
+}
+
+.grid-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background:
+    linear-gradient(to right, rgba(255,255,255,0.2) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255,255,255,0.2) 1px, transparent 1px);
+    background-size: 50px 50px;
+    mask-image: radial-gradient(circle, rgba(0,0,0,1) 50%, rgba(0,0,0,0) 100%);
+    -webkit-mask-image: radial-gradient(circle, rgba(0,0,0,1) 50%, rgba(0,0,0,0) 100%);
+    background-color: black;
+    z-index: -1;
+}
+
+.glow {
+    animation: text-pulse 15s ease-in-out infinite;
+    text-shadow: 0px 0px 50px #ffffff;
+}
+
+a {
+    width: 30px;
+    height: 30px;
+    font-size: 30px;
+}
+
+.height-limit {
+    height: 30 px;
+    line-height: 0;
+}
