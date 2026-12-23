@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/static/gtg/:path*",
+      "destination": "https://gtg-update.joob.xyz/static/gtg/:path*"
+    }
+  ]
+}
